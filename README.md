@@ -26,3 +26,8 @@ The `world_layoffs` database includes a `layoffs` table with the following detai
 - MySQL
 - SQL
 - MySQL Workbench
+
+⛁ Database Table
+
+<img width="913" height="459" alt="Screenshot 2027-01-01 at 6 30 35 PM" src="https://github.com/user-attachments/assets/21e6674e-ae94-4f70-8f58-709f63c2fde1" />
+<img width="917" height="473" alt="Screenshot 2027-01-01 at 6 31 01 PM" src="https://github.com/user-attachments/assets/2c77f0bf-fdbc-4b6e-b8bb-2f6adb8b9315" />
